@@ -1,0 +1,21 @@
+<svg width="250" height="60" viewBox="0 0 250 60" xmlns="http://www.w3.org/2000/svg">
+  <!-- Font Import for standalone viewing -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&amp;display=swap');
+    text { font-family: 'Inter', sans-serif; }
+  </style>
+  
+  <!-- Icon Group -->
+  <g transform="translate(10, 10)">
+    <!-- Left Face (Dark Grey) -->
+    <path d="M20 40 L0 30 L0 10 L20 20 Z" fill="#333333"/>
+    <!-- Top Face (Black) -->
+    <path d="M20 20 L40 10 L20 0 L0 10 Z" fill="#000000"/>
+    <!-- Right Face (Orange - The Risk/Focus Element) -->
+    <path d="M20 40 L40 30 L40 10 L20 20 Z" fill="#FF6600"/>
+  </g>
+
+  <!-- Text Group -->
+  <text x="60" y="26" font-weight="700" font-size="18" fill="#111111">INSTITUTE OF</text>
+  <text x="60" y="46" font-weight="700" font-size="18" fill="#111111">DIGITAL RISK</text>
+</svg>
